@@ -60,10 +60,14 @@
     - **Dutch IBAN is necessary**.
     - Can be registered **online**.
     - After registration, **DigiD is necessary for login**. ([Reinstall](https://www.zilverenkruis.nl/consumenten/service/hulp-bij-online-problemen) if you cannot log in.)
-- https://www.zwitserleven.nl (**DigiD is necessary for login**):
-  - Wait for their letter (~6 months or at the end of the year).
-  - Select pension investment profile (default: HorizonBeleggen).
-  - Select fixed or variable pension (default: fixed).
+- Pension:
+  - https://www.zwitserleven.nl (**DigiD is necessary for login**):
+    - SGS BRS signed a contract with them.
+    - Wait for their letter (~6 months or at the end of the year).
+    - After first login, update/check personal data (phone number, family etc.).
+    - Select pension investment profile (default: HorizonBeleggen).
+    - Select fixed or variable pension (default: fixed).
+  - https://www.mijnpensioenoverzicht.nl/en
 - [TB deregistration **online**](https://www.neak.gov.hu/felso_menu/lakossagnak/ellatas_magyarorszagon/jogosultsag_az_ellatasra/kulfoldon_munkat_vallalok_bejelentese) (**within 15 days**).
   - NEAK notifies NAV automatically (confirmed by NAV on 31 Jul 2026). Still, if NAV bills you for the health service contribution, use form T1011U to get it cancelled retroactively **online**.
 - [Send the European Health Insurance Card (EHIC) back](https://www.neak.gov.hu/felso_menu/lakossagnak/ellatas_magyarorszagon/jogosultsag_az_ellatasra/kulfoldon_munkat_vallalok_bejelentese).
@@ -118,9 +122,6 @@
 - Dutch SIM card/eSIM. Some Dutch services accept Dutch numbers only.
   - [Simyo](https://www.simyo.nl/en/sim-only/bestellen)
 - GP registration.
-- Pension tracker:
-  - https://www.mijnpensioenoverzicht.nl/en
-  - https://www.zwitserleven.nl/ (SGS BRS signed a contract with them)
 - Tax declaration:
   - https://www.belastingdienst.nl/
 - [International credential evaluation](https://www.idw.nl/en/) (diploma recognition).
